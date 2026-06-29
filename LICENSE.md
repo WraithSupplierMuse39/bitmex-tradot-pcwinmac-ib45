@@ -1,4 +1,4 @@
-# 
+# VIP bitmex trading bot flux de travail for Mac OS | Premium bitmex trading bot flux de travail for PC Windows. Featuring API d'échange décentralisé and pools de liquidité DEX — optimized for maximum performance.
 
 
 
